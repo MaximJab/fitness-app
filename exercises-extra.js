@@ -63,6 +63,29 @@ EX.push(
   {t:0.56,p:{hx:-0.12,hy:0.4,hinge:50,RF:{fx:0.08},LF:{fx:0.08},R:{sh:6,inw:-1,el:0,rot:0},L:{sh:6,inw:-1,el:0,rot:0}},txt:'Explosiv nach oben springen'},
   {t:0.68,p:{hy:1.12,RF:{fx:0,fy:0.24,fa:-25},LF:{fx:0,fy:0.24,fa:-25},R:{sh:175,el:8,inw:-10},L:{sh:175,el:8,inw:-10}},txt:'Weich landen'},
   {t:0.8,p:{hy:0.86,hx:-0.04},txt:'Weich landen'},
-  {t:0.9,p:{},txt:'Aufrecht stehen'}]}
+  {t:0.9,p:{},txt:'Aufrecht stehen'}]},
+// Dez. 2026: Swing-Kombinationen und Schlitten schieben
+{id:'swing-kniebeuge',name:'Swing mit Kniebeuge',group:'Ganzkörper',level:'Mittel',muscles:'Vordere Oberschenkel, Po, Schultern, Rumpf',volume:'3 × 10',mistake:'Der Oberkörper kippt in der Kniebeuge nach vorne. Brust aufrecht, die Arme bleiben gestreckt.',stance:0.15,kb:'two',period:2.6,cam:{az:0.7},
+ steps:['Aufrecht stehen, Glocke mit beiden Händen und gestreckten Armen vor den Oberschenkeln.','Glocke nach vorne schwingen und gleichzeitig in die Kniebeuge gehen.','Unten in der Kniebeuge ist die Glocke oben auf Brusthöhe.','Beim Aufrichten schwingt die Glocke wieder nach unten. Im Stand ist sie am tiefsten Punkt.'],
+ keys:[
+  {t:0,p:{R:{sh:8,inw:17.8,el:5,fin:0,wr:0},L:{sh:8,inw:17.8,el:5,fin:0,wr:0}},txt:'Glocke nach vorne schwingen, in die Kniebeuge'},
+  {t:0.45,p:{hy:0.51,hx:-0.24,hinge:25,R:{sh:85,inw:17.8,el:8,fin:0,wr:0},L:{sh:85,inw:17.8,el:8,fin:0,wr:0}},txt:'Unten in der Kniebeuge: Glocke oben'},
+  {t:0.55,p:{hy:0.51,hx:-0.24,hinge:25,R:{sh:85,inw:17.8,el:8,fin:0,wr:0},L:{sh:85,inw:17.8,el:8,fin:0,wr:0}},txt:'Aufrichten, Glocke schwingt nach unten'}]},
+{id:'swing-ausfallschritt',name:'Swing mit Ausfallschritt',group:'Ganzkörper',level:'Mittel',muscles:'Vordere Oberschenkel, Po, Schultern, Rumpf, Gleichgewicht',volume:'3 × 6 pro Bein',mistake:'Im Ausfallschritt kippt der Oberkörper nach vorne. Brust aufrecht, die Arme bleiben gestreckt.',stance:0.13,kb:'two',period:4.4,cam:{az:0.85},
+ steps:['Aufrecht stehen, Glocke mit beiden Händen und gestreckten Armen vor den Oberschenkeln.','Glocke nach vorne schwingen und gleichzeitig mit einem Bein nach hinten in den Ausfallschritt gehen.','Unten im Ausfallschritt ist die Glocke oben auf Brusthöhe.','Beim Aufrichten schwingt die Glocke wieder nach unten. Danach mit dem anderen Bein.'],
+ keys:[
+  {t:0,p:{R:{sh:8,inw:17.8,el:5,fin:0,wr:0},L:{sh:8,inw:17.8,el:5,fin:0,wr:0}},txt:'Glocke nach vorne, rechtes Bein nach hinten'},
+  {t:0.22,p:{hx:-0.2,hy:0.55,hinge:5,RF:{fx:-0.55,fy:0.12,fa:-30},R:{sh:85,inw:17.8,el:8,fin:0,wr:0},L:{sh:85,inw:17.8,el:8,fin:0,wr:0}},txt:'Unten im Ausfallschritt: Glocke oben'},
+  {t:0.28,p:{hx:-0.2,hy:0.55,hinge:5,RF:{fx:-0.55,fy:0.12,fa:-30},R:{sh:85,inw:17.8,el:8,fin:0,wr:0},L:{sh:85,inw:17.8,el:8,fin:0,wr:0}},txt:'Aufrichten, Glocke schwingt nach unten'},
+  {t:0.5,p:{R:{sh:8,inw:17.8,el:5,fin:0,wr:0},L:{sh:8,inw:17.8,el:5,fin:0,wr:0}},txt:'Glocke nach vorne, linkes Bein nach hinten'},
+  {t:0.72,p:{hx:-0.2,hy:0.55,hinge:5,LF:{fx:-0.55,fy:0.12,fa:-30},R:{sh:85,inw:17.8,el:8,fin:0,wr:0},L:{sh:85,inw:17.8,el:8,fin:0,wr:0}},txt:'Unten im Ausfallschritt: Glocke oben'},
+  {t:0.78,p:{hx:-0.2,hy:0.55,hinge:5,LF:{fx:-0.55,fy:0.12,fa:-30},R:{sh:85,inw:17.8,el:8,fin:0,wr:0},L:{sh:85,inw:17.8,el:8,fin:0,wr:0}},txt:'Aufrichten, Glocke schwingt nach unten'}]},
+{id:'schlitten-schieben',name:'Schlitten schieben',group:'Ganzkörper',level:'Einsteiger',type:'sled',equip:'Schlitten',muscles:'Vordere Oberschenkel, Po, Waden, Rumpf, Ausdauer',volume:'4 × 20 m',mistake:'Die Hüfte geht nach oben und der Rücken rundet sich. Hüfte tief, der Körper bildet eine Linie von Kopf bis Ferse.',stance:0.11,kb:'none',period:1.3,props:[{x:0.95,w:0.7,h:0.16,d:0.62},{x:0.95,y:0.16,w:0.5,h:0.1,d:0.4},{x:0.62,z:0.24,w:0.05,h:1.08,d:0.05},{x:0.62,z:-0.24,w:0.05,h:1.08,d:0.05},{x:0.785,y:0.12,z:0.24,w:0.36,h:0.04,d:0.04},{x:0.785,y:0.12,z:-0.24,w:0.36,h:0.04,d:0.04}],cam:{x:0.3,y:0.75,R:4.4,h:1.3,az:0.35},
+ steps:['Hände an die Stangen des Schlittens, Arme fast gestreckt.','Oberkörper etwa 45 Grad nach vorne neigen, Rücken gerade.','Mit kurzen, kräftigen Schritten über die Fußballen nach vorne drücken.','Hüfte tief halten und gleichmäßig weiterschieben, bis die Strecke geschafft ist.'],
+ keys:[
+  {t:0,txt:'Linkes Bein drückt nach hinten ab',p:{hx:-0.08,hinge:48,hy:0.8,RF:{fx:-0.12,fy:0.05,fa:0},LF:{fx:-0.6,fy:0.06,fa:-38},R:{sh:4,inw:-18,el:115,rot:0},L:{sh:4,inw:-18,el:115,rot:0}}},
+  {t:0.25,txt:'Linkes Knie nach vorne ziehen',p:{hx:-0.08,hinge:48,hy:0.82,LF:{fx:-0.3,fy:0.2,fa:-10},RF:{fx:-0.42,fy:0.05,fa:-20},R:{sh:2,inw:-17,el:114,rot:0},L:{sh:2,inw:-17,el:114,rot:0}}},
+  {t:0.5,txt:'Rechtes Bein drückt nach hinten ab',p:{hx:-0.08,hinge:48,hy:0.8,LF:{fx:-0.12,fy:0.05,fa:0},RF:{fx:-0.6,fy:0.06,fa:-38},R:{sh:4,inw:-18,el:115,rot:0},L:{sh:4,inw:-18,el:115,rot:0}}},
+  {t:0.75,txt:'Rechtes Knie nach vorne ziehen',p:{hx:-0.08,hinge:48,hy:0.82,RF:{fx:-0.3,fy:0.2,fa:-10},LF:{fx:-0.42,fy:0.05,fa:-20},R:{sh:2,inw:-17,el:114,rot:0},L:{sh:2,inw:-17,el:114,rot:0}}}]}
 );
 EX.forEach(e=>{e.type=e.type||'kettlebell';if(e.kbCount==null)e.kbCount=e.type==='kettlebell'?(e.kbL?2:1):0;});
