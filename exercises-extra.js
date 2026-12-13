@@ -86,6 +86,15 @@ EX.push(
   {t:0,txt:'Linkes Bein drückt nach hinten ab',p:{hx:-0.08,hinge:48,hy:0.8,RF:{fx:-0.12,fy:0.05,fa:0},LF:{fx:-0.6,fy:0.06,fa:-38},R:{sh:4,inw:-18,el:115,rot:0},L:{sh:4,inw:-18,el:115,rot:0}}},
   {t:0.25,txt:'Linkes Knie nach vorne ziehen',p:{hx:-0.08,hinge:48,hy:0.82,LF:{fx:-0.3,fy:0.2,fa:-10},RF:{fx:-0.42,fy:0.05,fa:-20},R:{sh:2,inw:-17,el:114,rot:0},L:{sh:2,inw:-17,el:114,rot:0}}},
   {t:0.5,txt:'Rechtes Bein drückt nach hinten ab',p:{hx:-0.08,hinge:48,hy:0.8,LF:{fx:-0.12,fy:0.05,fa:0},RF:{fx:-0.6,fy:0.06,fa:-38},R:{sh:4,inw:-18,el:115,rot:0},L:{sh:4,inw:-18,el:115,rot:0}}},
-  {t:0.75,txt:'Rechtes Knie nach vorne ziehen',p:{hx:-0.08,hinge:48,hy:0.82,RF:{fx:-0.3,fy:0.2,fa:-10},LF:{fx:-0.42,fy:0.05,fa:-20},R:{sh:2,inw:-17,el:114,rot:0},L:{sh:2,inw:-17,el:114,rot:0}}}]}
+  {t:0.75,txt:'Rechtes Knie nach vorne ziehen',p:{hx:-0.08,hinge:48,hy:0.82,RF:{fx:-0.3,fy:0.2,fa:-10},LF:{fx:-0.42,fy:0.05,fa:-20},R:{sh:2,inw:-17,el:114,rot:0},L:{sh:2,inw:-17,el:114,rot:0}}}]},
+{id:'kniender-holzhacker',name:'Kniender Holzhacker',group:'Bauch',level:'Mittel',muscles:'Schräge Bauchmuskeln, Rumpf, Schultern, Hüftstabilität',volume:'3 × 8 pro Seite',mistake:'Die Hüfte kippt oder das Becken dreht mit. Po fest anspannen, die Drehung kommt aus dem Oberkörper.',stance:0.12,kb:'two',base:{hx:0,hy:0.52,hinge:4,RF:{fx:0.42,fy:0.05,fa:0},LF:{fx:-0.46,fy:0.09,fa:-70}},period:3,cam:{x:0.05,y:0.75,R:3.8,h:1.2,az:1.05},
+ steps:['Halbknien: linkes Knie am Boden, rechter Fuß vorne, beide Knie etwa im rechten Winkel.','Glocke seitlich am Griff fassen und über die linke Schulter nach oben führen.','Die Glocke diagonal nach unten außen neben das rechte Knie ziehen, der Oberkörper dreht mit.','Kontrolliert zurück nach oben, nach allen Wiederholungen Knie und Seite wechseln.'],
+ keys:[
+  {t:0,p:{tw:28,R:{sh:150,inw:27,el:34,rot:90},L:{sh:125,inw:22,el:82,rot:-61}},txt:'Diagonal nach unten ziehen'},
+  {t:0.2,p:{tw:0,R:{sh:14,inw:38,el:103,rot:0},L:{sh:14,inw:38,el:103,rot:0}},txt:'Diagonal nach unten ziehen'},
+  {t:0.38,p:{tw:-32,R:{sh:37,inw:-2,el:5,rot:-31},L:{sh:34,inw:30,el:4,rot:-66}},txt:'Unten: Glocke außen neben dem vorderen Knie'},
+  {t:0.48,p:{tw:-32,R:{sh:37,inw:-2,el:5,rot:-31},L:{sh:34,inw:30,el:4,rot:-66}},txt:'Kontrolliert zurück nach oben'},
+  {t:0.72,p:{tw:0,R:{sh:14,inw:38,el:103,rot:0},L:{sh:14,inw:38,el:103,rot:0}},txt:'Kontrolliert zurück nach oben'},
+  {t:0.92,p:{tw:28,R:{sh:150,inw:27,el:34,rot:90},L:{sh:125,inw:22,el:82,rot:-61}},txt:'Oben: Glocke über der hinteren Schulter'}]}
 );
 EX.forEach(e=>{e.type=e.type||'kettlebell';if(e.kbCount==null)e.kbCount=e.type==='kettlebell'?(e.kbL?2:1):0;});
